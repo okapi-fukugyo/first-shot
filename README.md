@@ -32,7 +32,9 @@ Tested in Muse: a barista's apron recolored navy → dark green with the
 person, pose, hands and window light held.
 
 It is also built to stay out of the way: if another skill or workflow owns
-the image, it defers; if you wrote a complete prompt yourself, it uses it
+the image, it defers — unless you name first-shot for the request, in which
+case it supplies the prompt discipline and the edit form while the workflow
+keeps its own rules. If you wrote a complete prompt yourself, it uses it
 as-is; it asks no intake questions.
 
 ## Install (Muse)
