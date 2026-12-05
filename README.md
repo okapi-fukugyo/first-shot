@@ -73,7 +73,7 @@ no text or logos at all.
 
 ## Evidence (all generated in Muse, first try unless noted)
 
-**Japanese text — 10 of 10 exact, including small print, vertical
+**Japanese text — 10 of 10 exact, including vertical
 writing and a handwritten-style notice**
 
 ![Japanese text examples](examples/japanese-text.jpg)
