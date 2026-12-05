@@ -71,6 +71,23 @@ brand-like bags everywhere. The 7-slot version gave the specified Japanese
 barista, navy apron, milk poured with both hands, window light only — and
 no text or logos at all.
 
+## Evidence (all generated in Muse, first try unless noted)
+
+**Japanese text — 10 of 10 exact, including small print, vertical
+writing and a handwritten-style notice**
+
+![Japanese text examples](examples/japanese-text.jpg)
+
+**Face consistency — the same person in a new scene
+(5 scene changes, 4 people, judged by eye)**
+
+![Face consistency examples](examples/face-consistency.jpg)
+
+**Preserve edits — change one thing, keep everything else
+(car colour; cardigan colour)**
+
+![Preserve edit examples](examples/preserve-edits.jpg)
+
 ## What it is not
 
 - It does not raise the model's raw beauty. Muse's image generation is
